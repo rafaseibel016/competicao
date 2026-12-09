@@ -48,6 +48,7 @@ Ambiente utilizado: [onlinegdb.com](https://www.onlinegdb.com/) (compilador onli
 |`times.txt`, `jogos.txt`|Dados de exemplo já cadastrados.|
 
 4. Principais structs
+
 typedef struct {
 
     int id;
