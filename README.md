@@ -48,20 +48,33 @@ Ambiente utilizado: [onlinegdb.com](https://www.onlinegdb.com/) (compilador onli
 |`times.txt`, `jogos.txt`|Dados de exemplo já cadastrados.|
 
 4. Principais structs
-typedef struct {            // times.h
-    int id;                 // gerado automaticamente
+typedef struct {
+
+    int id;
+   
     char nome\[TAM_NOME];
+   
     char tecnico\[TAM_TECNICO];
+   
     int vitorias;
+   
     int derrotas;
+   
 } time;
 
-typedef struct jogo {       // jogos.h
-    int idJ;                // gerado automaticamente
-    char timeA\[TAM_NOME];   // nome do primeiro time
-    char timeB\[TAM_NOME];   // nome do segundo time
-    int pontosA;            // sets ganhos pelo time A
-    int pontosB;            // sets ganhos pelo time B
+typedef struct jogo {
+
+    int idJ;   
+    
+    char timeA\[TAM_NOME]; 
+    
+    char timeB\[TAM_NOME]; 
+    
+    int pontosA;    
+    
+    int pontosB;  
+    
+    
 } jogo;
 
 
