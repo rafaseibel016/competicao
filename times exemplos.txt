@@ -1,0 +1,5 @@
+1 Raios Ana 2 0
+2 Tubaroes Carlos 0 1
+3 Falcoes Marina 1 1
+4 Lobos Pedro 0 1
+5 Aguias Julia 0 0
