@@ -63,6 +63,7 @@ typedef struct {
 } time;
 
 typedef struct jogo {
+
     int idJ;
     
     char timeA\[TAM_NOME];
