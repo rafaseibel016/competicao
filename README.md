@@ -36,10 +36,15 @@ Ambiente utilizado: [onlinegdb.com](https://www.onlinegdb.com/) (compilador onli
 ## 3. Módulos do projeto
 
 |Arquivo|Para que serve|
+
 |`main.c`|Menu principal, carrega os dados ao iniciar e grava ao encerrar.|
+
 |`times.h` / `times.c`|Struct time e operações de times (cadastro, listagem, busca, alteração, exclusão e pódio).|
+
 |`jogos.h` / `jogos.c`|Struct jogo e operações de jogos (cadastro, listagem, busca, alteração e exclusão), incluindo a atualização de vitórias e derrotas dos times.|
+
 |`arquivos.h` / `arquivos.c`|Leitura e gravação dos dados nos arquivos de texto.|
+
 |`times.txt`, `jogos.txt`|Dados de exemplo já cadastrados.|
 
 4. Principais structs
