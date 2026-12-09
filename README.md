@@ -63,17 +63,11 @@ typedef struct {
 } time;
 
 typedef struct jogo {
-
     int idJ;   
-    
     char timeA\[TAM_NOME]; 
-    
     char timeB\[TAM_NOME]; 
-    
     int pontosA;    
-    
     int pontosB;  
-    
     
 } jogo;
 
