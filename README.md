@@ -27,7 +27,9 @@ Ambiente utilizado: [onlinegdb.com](https://www.onlinegdb.com/) (compilador onli
    * dados de exemplo: `times.txt` e `jogos.txt`
 
 3 - Clique em Run. O OnlineGDB compila todos os arquivos .c do projeto juntos e executa o programa.
+
 4 - Use o menu que aparece na parte inferior da tela, digitando o número da opção e apertando Enter.
+
 5 - Para os dados serem gravados nos arquivos, encerre sempre pela opção "0 - ENCERRAR" do menu.
 
 ## 3. Módulos do projeto
