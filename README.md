@@ -22,6 +22,7 @@ Ambiente utilizado: [onlinegdb.com](https://www.onlinegdb.com/) (compilador onli
 ## Passo a passo no OnlineGDB
 
 1 - Acesse https://www.onlinegdb.com/ e escolha a linguagem C (no seletor no canto superior direito).
+
 2 - Coloque no projeto todos os arquivos abaixo (use o botão new file no canto superior esquerdo para criar cada um e cole o conteúdo; o main.c já existe por padrão):
    * código: `main.c`, `times.c`, `times.h`, `jogos.c`, `jogos.h`, `arquivos.c`, `arquivos.h`
    * dados de exemplo: `times.txt` e `jogos.txt`
