@@ -26,6 +26,7 @@ int main()
     
     do
     {
+        printf("\n======== MENU ========");
         printf("\n1-Cadastro de times\n2-Cadastro de jogos\n3-Operação de dados\n4-Resultados\n0-ENCERRAR\nEscolha uma opção: ");
         scanf("%d", &opcao1);
         
